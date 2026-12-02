@@ -14,13 +14,13 @@ Skill de Claude Code que saca clips verticales 9:16 para TikTok, Reels y Shorts 
 **En un proyecto** (solo ese proyecto la usa):
 
 ```bash
-git clone https://github.com/__USUARIO__/clips-set .claude/skills/clips-set
+git clone https://github.com/carlosdarainfo/clips-set .claude/skills/clips-set
 ```
 
 **Global** (todos tus proyectos):
 
 ```bash
-git clone https://github.com/__USUARIO__/clips-set ~/.claude/skills/clips-set
+git clone https://github.com/carlosdarainfo/clips-set ~/.claude/skills/clips-set
 ```
 
 Reinicia Claude Code o abre una sesión nueva para que aparezca la skill.
